@@ -1,0 +1,14 @@
+[project]
+name = "model-studio"
+description = "Pack de nodes ComfyUI pour un studio IA"
+version = "0.1.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/alexxsrgt/ComfyUI-ModelStudio"
+
+# Avant de publier sur le Comfy Registry : renseigner PublisherId.
+[tool.comfy]
+PublisherId = ""
+DisplayName = "AI Model Studio"
